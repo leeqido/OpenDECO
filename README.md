@@ -1,7 +1,7 @@
-# OpenDECO releases
+# OpenDECO
 
-Signed firmware releases of OpenDECO, a custom OpenWrt-based firmware for the TP-Link Deco X60 v2
-(mesh, parental controls, VPN, managed from its own app and web dashboard). OpenDECO is an
+OpenDECO is a custom OpenWrt-based firmware for the TP-Link Deco X60 v2
+(mesh, parental controls, VPN), managed from its own app and web dashboard. It is an
 independent project. It is not affiliated with, endorsed by or supported by TP-Link; "TP-Link"
 and "Deco" are TP-Link's trademarks, used here only to name the hardware it runs on.
 
@@ -11,7 +11,7 @@ appear here once their licence material (below) is complete.
 ## Source code
 
 OpenDECO's own source code (the router service, the app and web dashboard, the build scripts)
-is kept private for now and will be published when it is ready.
+is kept private for now and will be published in this repository when it is ready.
 
 The firmware is built on OpenWrt and the Linux kernel, which are free software under the GNU
 GPL and other licences. Every release published here will come with the complete corresponding
@@ -22,7 +22,7 @@ third-party licences. A binary is never published here without its source.
 
 Routers running OpenDECO check here once a day:
 
-    https://github.com/leeqido/opendeco-releases/releases/latest/download/opendeco-x60.json
+    https://github.com/leeqido/OpenDECO/releases/latest/download/opendeco-x60.json
 
 A release contains:
 
